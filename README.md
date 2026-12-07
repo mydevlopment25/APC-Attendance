@@ -1,2 +1,2 @@
-# APC-Attendance
+#Attendance
 Android Attendance Management Application
